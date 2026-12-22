@@ -1,11 +1,281 @@
 {
-  "updatedAt": "2026-12-13T18:20:00-03:00",
+  "updatedAt": "2026-12-22T13:42:22.449674+00:00",
   "channel": {
     "id": "UCkfTNU7T5mUPF2XICoclcLw",
     "handle": "@SombradoHolofote",
-    "subscribersLabel": "5,11K"
+    "subscribersLabel": "8,53K"
   },
   "episodes": [
+    {
+      "id": "TGDTBWqkuEY",
+      "title": "​Por Que o TV Pirata Sumiu no Auge",
+      "url": "https://www.youtube.com/watch?v=TGDTBWqkuEY",
+      "thumb": "https://i.ytimg.com/vi/TGDTBWqkuEY/maxresdefault.jpg",
+      "durationSec": 1280,
+      "durationLabel": "21:20",
+      "views": 33533,
+      "likes": 410,
+      "publishedAt": "2026-12-20",
+      "publishedLabel": "20 dez 2026",
+      "categories": [
+        "SBT",
+        "Globo",
+        "RedeTV! & Band",
+        "Humor & Bastidores",
+        "Guerras da TV"
+      ],
+      "synopsis": "Entre 1988 e 1992, o TV Pirata quebrou a fórmula do humor na TV Globo, colocou atores de teatro para ironizar a própria emissora no horário nobre e enfrentou o maior terremoto de audiência da época: a chegada de Pantanal na Rede Manchete. Neste documentário, você confere a história completa da criação, das maratonas de gravação de 14...",
+      "chapters": [
+        {
+          "title": "Como Pantanal derrubou o humorístico mais influente da Globo",
+          "sec": 0
+        },
+        {
+          "title": "O \"Hack\" na Globo (1987–1988)",
+          "sec": 33
+        },
+        {
+          "title": "O Choque de Gerações e a Febre Nacional (1988)",
+          "sec": 270
+        },
+        {
+          "title": "A Fábrica de 14 Horas e o Desmanche do Elenco (1989–1990)",
+          "sec": 557
+        },
+        {
+          "title": "O Golpe de Pantanal e o Fim na Terça Nobre (1990–1992)",
+          "sec": 754
+        },
+        {
+          "title": "O Legado, o Acervo e Por Onde Andam Hoje",
+          "sec": 998
+        }
+      ]
+    },
+    {
+      "id": "FpTOMK9magw",
+      "title": "Por Que A Grande Família Realmente Acabou",
+      "url": "https://www.youtube.com/watch?v=FpTOMK9magw",
+      "thumb": "https://i.ytimg.com/vi/FpTOMK9magw/maxresdefault.jpg",
+      "durationSec": 1030,
+      "durationLabel": "17:10",
+      "views": 80997,
+      "likes": 563,
+      "publishedAt": "2026-12-18",
+      "publishedLabel": "18 dez 2026",
+      "categories": [
+        "SBT",
+        "Globo",
+        "RedeTV! & Band",
+        "Humor & Bastidores",
+        "Guerras da TV"
+      ],
+      "synopsis": "A Grande Família saiu do ar em 2014 ainda marcando mais de 20 pontos de audiência, porque o próprio elenco decidiu parar antes que tudo desmoronasse por dentro. Da censura federal e da morte precoce de Vianinha nos anos 70 ao fenômeno dos 44 pontos, a perda de Rogério Cardoso, a briga de 2012 no estúdio, a disputa por direitos autorais...",
+      "chapters": [
+        {
+          "title": "O Preço de Quatorze Anos no Ar",
+          "sec": 0
+        },
+        {
+          "title": "Capítulo 1 · 1972–2001: Da Ditadura ao Retorno",
+          "sec": 55
+        },
+        {
+          "title": "Capítulo 2 · 2001–2008: Seu Flor, Beiçola e os 44 Pontos",
+          "sec": 269
+        },
+        {
+          "title": "Capítulo 3 · 2009–2014: O Desgaste, a Briga e o Fim no Auge",
+          "sec": 464
+        },
+        {
+          "title": "Capítulo 4 · 2014–2026: A Releitura Adulta e o Retiro dos Artistas",
+          "sec": 758
+        }
+      ]
+    },
+    {
+      "id": "eLYd8GVdrxM",
+      "title": "O Programa Que a Globo Tinha Vergonha",
+      "url": "https://www.youtube.com/watch?v=eLYd8GVdrxM",
+      "thumb": "https://i.ytimg.com/vi/eLYd8GVdrxM/maxresdefault.jpg",
+      "durationSec": 1342,
+      "durationLabel": "22:22",
+      "views": 69316,
+      "likes": 818,
+      "publishedAt": "2026-12-16",
+      "publishedLabel": "16 dez 2026",
+      "categories": [
+        "SBT",
+        "Globo",
+        "RedeTV! & Band",
+        "Humor & Bastidores",
+        "Guerras da TV"
+      ],
+      "synopsis": "A Globo tirou o Linha Direta do ar duas vezes — e, nas duas, o motivo nunca foi falta de audiência. No auge das quintas-feiras à noite, o programa encostava nos 40 pontos no Ibope e ajudou a localizar mais de 400 foragidos. Mesmo assim, enfrentou resistência interna, ações no STF e no STJ e a fuga de anunciantes do intervalo.",
+      "chapters": [
+        {
+          "title": "O programa que a Globo cancelou duas vezes (mesmo batendo 40 pontos)",
+          "sec": 0
+        },
+        {
+          "title": "1990, Hélio Costa e o pânico com o Ratinho em 1998",
+          "sec": 40
+        },
+        {
+          "title": "Marcelo Rezende, o veto de Daniella Perez e o contrato rasgado de Datena",
+          "sec": 247
+        },
+        {
+          "title": "Domingos Meirelles, mais de 400 presos, Linha Direta Mistério e a escola de astros",
+          "sec": 466
+        },
+        {
+          "title": "A fatura nos tribunais (STF e STJ) e o muro comercial de 2007",
+          "sec": 801
+        },
+        {
+          "title": "A volta com Pedro Bial em 2023, o caso Eloá/Sonia Abrão e o segundo cancelamento",
+          "sec": 1008
+        }
+      ]
+    },
+    {
+      "id": "L55ze5aXM6w",
+      "title": "Por que o CQC fracassou no auge?",
+      "url": "https://www.youtube.com/watch?v=L55ze5aXM6w",
+      "thumb": "https://i.ytimg.com/vi/L55ze5aXM6w/maxresdefault.jpg",
+      "durationSec": 1257,
+      "durationLabel": "20:57",
+      "views": 113893,
+      "likes": 1642,
+      "publishedAt": "2026-12-14",
+      "publishedLabel": "14 dez 2026",
+      "categories": [
+        "Globo",
+        "RedeTV! & Band",
+        "Humor & Bastidores",
+        "Guerras da TV"
+      ],
+      "synopsis": "Em 2008, um grupo de humoristas de terno preto e óculos escuros invadiu Brasília e bagunçou a televisão brasileira — até a própria Band deixar o programa morrer. Da estreia com apenas dois pontos de audiência até a campanha de 120 mil assinaturas no Congresso, a TV rastreada por GPS em Barueri, os processos milionários, o racha na...",
+      "chapters": [
+        {
+          "title": "Abertura",
+          "sec": 0
+        },
+        {
+          "title": "Os Homens de Preto e a Invasão de Brasília (2008–2009)",
+          "sec": 69
+        },
+        {
+          "title": "O Auge, a Censura e o Outro Lado do Proteste Já (2009–2011)",
+          "sec": 282
+        },
+        {
+          "title": "A Implosão da Bancada e a Guerra dos Egos (2011–2014)",
+          "sec": 562
+        },
+        {
+          "title": "O Dinheiro Que Não Voltava e o Choque de 2015 (2014–2015)",
+          "sec": 833
+        },
+        {
+          "title": "A Volta Engavetada e o Veredito (2025–2026)",
+          "sec": 1147
+        }
+      ]
+    },
+    {
+      "id": "3Pvc6N5FKaE",
+      "title": "Quem apagou o Casseta & Planeta da TV?",
+      "url": "https://www.youtube.com/watch?v=3Pvc6N5FKaE",
+      "thumb": "https://i.ytimg.com/vi/3Pvc6N5FKaE/maxresdefault.jpg",
+      "durationSec": 1143,
+      "durationLabel": "19:03",
+      "views": 441412,
+      "likes": 4957,
+      "publishedAt": "2026-12-11",
+      "publishedLabel": "11 dez 2026",
+      "categories": [
+        "SBT",
+        "Globo",
+        "RedeTV! & Band",
+        "Humor & Bastidores",
+        "Guerras da TV"
+      ],
+      "synopsis": "Durante quase 20 anos, o Casseta & Planeta, Urgente! dominou as noites de terça-feira da TV Globo, criou fenômenos como as Organizações Tabajara e Seu Creysson e parodiava a novela das oito minutos depois de ela ir ao ar. Mas por trás da audiência de 40 pontos, o grupo enfrentou vetos pesados da emissora, o cerco do politicamente...",
+      "chapters": [
+        {
+          "title": "O Apagamento",
+          "sec": 0
+        },
+        {
+          "title": "Do Bar da UFRJ à Vingança a Tim Maia (1978–1991)",
+          "sec": 63
+        },
+        {
+          "title": "A Engenharia das Terças e o Fenômeno Tabajara (1992–2002)",
+          "sec": 229
+        },
+        {
+          "title": "Os Vetos da Globo, o Politicamente Correto e os Socos (2001–2007)",
+          "sec": 431
+        },
+        {
+          "title": "40 Pontos, o Cinema e a Manhã em Munique (2003–2006)",
+          "sec": 618
+        },
+        {
+          "title": "A Queda de 40 para 23 Pontos (2006–2010)",
+          "sec": 807
+        },
+        {
+          "title": "O Erro Triplo de 2012 e o Racha Entre Amigos (2012–2019)",
+          "sec": 886
+        },
+        {
+          "title": "Quem Apagou o Casseta & Planeta? (2020–Hoje)",
+          "sec": 982
+        }
+      ]
+    },
+    {
+      "id": "w87Un8Euhc8",
+      "title": "Quando a Globo Quase Perdeu Para o SBT",
+      "url": "https://www.youtube.com/watch?v=w87Un8Euhc8",
+      "thumb": "https://i.ytimg.com/vi/w87Un8Euhc8/maxresdefault.jpg",
+      "durationSec": 1228,
+      "durationLabel": "20:28",
+      "views": 22259,
+      "likes": 269,
+      "publishedAt": "2026-12-10",
+      "publishedLabel": "10 dez 2026",
+      "categories": [
+        "SBT",
+        "Globo",
+        "RedeTV! & Band",
+        "Guerras da TV"
+      ],
+      "synopsis": "Por quase três décadas, ninguém chegava perto da Globo na televisão brasileira. Entre o fim de 1997 e o fim de 2001, uma sequência improvável de saídas, perdas súbitas e jogadas de bastidor abriu a maior brecha da história — colocando o SBT cara a cara com a liderança no horário nobre.",
+      "chapters": [
+        {
+          "title": "Abertura · A Rachadura na Fortaleza (1997–1998)",
+          "sec": 0
+        },
+        {
+          "title": "O Contra-Ataque do SBT: Ratinho, Eduardo Lafon e a Guerra dos Domingos",
+          "sec": 355
+        },
+        {
+          "title": "A Perda do Cérebro e o Golpe de Mestre: Casa dos Artistas",
+          "sec": 689
+        },
+        {
+          "title": "Por Que o Trono Não Mudou de Mão: BBB, Novelas e a Máquina Industrial",
+          "sec": 1015
+        }
+      ]
+    },
     {
       "id": "3cjzsvdR_Ww",
       "title": "A Guerra Nos Bastidores do Pânico na TV",
@@ -13,65 +283,43 @@
       "thumb": "https://i.ytimg.com/vi/3cjzsvdR_Ww/maxresdefault.jpg",
       "durationSec": 1379,
       "durationLabel": "22:59",
-      "views": 574723,
-      "likes": 7332,
+      "views": 1090159,
+      "likes": 12359,
       "publishedAt": "2026-12-08",
       "publishedLabel": "08 dez 2026",
-      "categories": ["RedeTV! & Band", "Humor & Bastidores"],
-      "synopsis": "Em 2003, o Pânico entrou na TV com R$ 35 mil no bolso e 90 dias para provar que merecia ficar no ar. Da engenharia de grade na RedeTV! aos bastidores de Clodovil, caso Zina e fuga secreta para a Band até o rombo de R$ 15 milhões no mesmo ano em que batiam 2 bilhões de visualizações no YouTube.",
+      "categories": [
+        "SBT",
+        "Globo",
+        "RedeTV! & Band",
+        "Humor & Bastidores",
+        "Guerras da TV"
+      ],
+      "synopsis": "Em 2003, o Pânico entrou na TV com R$ 35 mil no bolso e 90 dias para provar que merecia ficar no ar. Poucos anos depois, batia a Globo aos domingos, infiltrava câmera escondida nos bastidores do Big Brother Brasil e virava dor de cabeça fixa nos departamentos jurídicos do país.",
       "chapters": [
-        {"title": "De R$ 35 Mil ao Topo do Domingo", "sec": 0},
-        {"title": "Da Rádio à Mina de Ouro (2003–2010)", "sec": 55},
-        {"title": "O Preço do Limite: Processos, Liminares e Lista Negra", "sec": 436},
-        {"title": "A Guerra por Dentro e a Fuga pra Band (2011–2012)", "sec": 802},
-        {"title": "O Moedor de Carne na Band (2012–2016)", "sec": 965},
-        {"title": "O Paradoxo do Fim e o Círculo Fechado (2017–2020)", "sec": 1213}
-      ]
-    },
-    {
-      "id": "X6WehCMmjXA",
-      "title": "O Racha Interno Que Dividiu Os Trapalhões",
-      "url": "https://www.youtube.com/watch?v=X6WehCMmjXA",
-      "thumb": "https://i.ytimg.com/vi/X6WehCMmjXA/maxresdefault.jpg",
-      "durationSec": 926,
-      "durationLabel": "15:26",
-      "views": 490025,
-      "likes": 1796,
-      "publishedAt": "2026-11-26",
-      "publishedLabel": "26 nov 2026",
-      "categories": ["Globo", "Humor & Bastidores"],
-      "synopsis": "Por trás do palhaço mais amado do Brasil, existia uma disputa milionária que rachou Os Trapalhões diante da imprensa em 1983: a capa da Veja, a emboscada no Teatro Fênix, a guerra dos filmes no Natal, o almoço secreto de Beto Carrero e a defesa surpreendente de Dedé Santana.",
-      "chapters": [
-        {"title": "Por trás do palhaço mais amado do Brasil", "sec": 0},
-        {"title": "A Capa da Veja que Acendeu o Estopim (1983)", "sec": 67},
-        {"title": "A Emboscada no Teatro Fênix", "sec": 192},
-        {"title": "A Guerra Fria dos Filmes e o Almoço de Beto Carrero", "sec": 277},
-        {"title": "A Fama de \"Dr. Renato\" (Nizo Neto, Carlos Alberto e Faustão)", "sec": 394},
-        {"title": "A Esquete Profética (1983 → 2008) e o Que Dedé Santana Revelou", "sec": 592}
-      ]
-    },
-    {
-      "id": "-g1QpMi6FRo",
-      "title": "Por que eles saíram? As brigas reais de A Praça é Nossa",
-      "url": "https://www.youtube.com/watch?v=-g1QpMi6FRo",
-      "thumb": "https://i.ytimg.com/vi/-g1QpMi6FRo/maxresdefault.jpg",
-      "durationSec": 912,
-      "durationLabel": "15:12",
-      "views": 477037,
-      "likes": 2861,
-      "publishedAt": "2026-11-28",
-      "publishedLabel": "28 nov 2026",
-      "categories": ["SBT", "Humor & Bastidores"],
-      "synopsis": "Da origem do banco com Manoel de Nóbrega e os 11 anos de silêncio com Silvio Santos até a guerra da Filó (Gorete Milagres), as demissões de Batoré e Moacyr Franco, as saídas de Paulinho Gogó e Matheus Ceará e o choque com a nova geração de influenciadores.",
-      "chapters": [
-        {"title": "Os bastidores secretos do banco mais famoso da TV", "sec": 0},
-        {"title": "O banco era do pai e a estreia histórica com Silvio Santos", "sec": 82},
-        {"title": "Os 11 anos de silêncio e a verdade revelada na enchente", "sec": 211},
-        {"title": "A mágoa com Renato Aragão e a humildade de Ronald Golias", "sec": 334},
-        {"title": "A guerra da Filó: Carlos Alberto vs. Gorete Milagres", "sec": 470},
-        {"title": "As demissões que racharam a Praça: Batoré e Moacyr Franco", "sec": 577},
-        {"title": "A debandada moderna e o dia em que ele parou João Plenário", "sec": 662},
-        {"title": "O choque com influenciadores e o intocável do novo SBT", "sec": 786}
+        {
+          "title": "De R$ 35 Mil ao Topo do Domingo",
+          "sec": 0
+        },
+        {
+          "title": "Da Rádio à Mina de Ouro (2003–2010)",
+          "sec": 55
+        },
+        {
+          "title": "O Preço do Limite: Processos, Liminares e Lista Negra",
+          "sec": 436
+        },
+        {
+          "title": "A Guerra por Dentro e a Fuga pra Band (2011–2012)",
+          "sec": 802
+        },
+        {
+          "title": "O Moedor de Carne na Band (2012–2016)",
+          "sec": 965
+        },
+        {
+          "title": "O Paradoxo do Fim e o Círculo Fechado (2017–2020)",
+          "sec": 1213
+        }
       ]
     },
     {
@@ -81,43 +329,95 @@
       "thumb": "https://i.ytimg.com/vi/gOHk8sbBbHo/maxresdefault.jpg",
       "durationSec": 1203,
       "durationLabel": "20:03",
-      "views": 386584,
-      "likes": 4277,
+      "views": 518277,
+      "likes": 5671,
       "publishedAt": "2026-12-06",
       "publishedLabel": "06 dez 2026",
-      "categories": ["Globo", "Humor & Bastidores"],
-      "synopsis": "Por trás das risadas da Escolinha do Professor Raimundo, o elenco viveu rivalidades reais, processos na Justiça, o embate direto de Chico Anysio com a direção da Globo que terminou em geladeira, o rompimento e reconciliação com Tom Cavalcante e a trajetória das outras Escolinhas.",
+      "categories": [
+        "SBT",
+        "Globo",
+        "RedeTV! & Band",
+        "Humor & Bastidores"
+      ],
+      "synopsis": "Por trás das risadas da Escolinha do Professor Raimundo, os bastidores escondiam brigas reais entre o elenco, ciúme profissional, processos na Justiça e um embate direto de Chico Anysio com a direção da Globo que terminou em geladeira e corte de salário.",
       "chapters": [
-        {"title": "O que acontecia atrás da lousa verde?", "sec": 0},
-        {"title": "O clima pesado no camarim", "sec": 54},
-        {"title": "Brigas reais que o público não via", "sec": 222},
-        {"title": "A queda de braço com a emissora", "sec": 451},
-        {"title": "Os Clones: Da Record ao Vexame de 2026", "sec": 639},
-        {"title": "O legado do remake e as mágoas", "sec": 881},
-        {"title": "A Carta de Reconciliação e o Legado", "sec": 1047}
+        {
+          "title": "O que acontecia atrás da lousa verde?",
+          "sec": 0
+        },
+        {
+          "title": "O clima pesado no camarim",
+          "sec": 54
+        },
+        {
+          "title": "Brigas reais que o público não via",
+          "sec": 222
+        },
+        {
+          "title": "A queda de braço com a emissora",
+          "sec": 451
+        },
+        {
+          "title": "Os Clones: Da Record ao Vexame de 2026",
+          "sec": 639
+        },
+        {
+          "title": "O legado do remake e as mágoas",
+          "sec": 881
+        },
+        {
+          "title": "A Carta de Reconciliação e o Legado",
+          "sec": 1047
+        }
       ]
     },
     {
-      "id": "YM7T-w04NTI",
-      "title": "Silvio Santos vs. Senor Abravanel: O Homem Além da TV",
-      "url": "https://www.youtube.com/watch?v=YM7T-w04NTI",
-      "thumb": "https://i.ytimg.com/vi/YM7T-w04NTI/maxresdefault.jpg",
-      "durationSec": 1052,
-      "durationLabel": "17:32",
-      "views": 298891,
-      "likes": 3093,
-      "publishedAt": "2026-11-24",
-      "publishedLabel": "24 nov 2026",
-      "categories": ["SBT"],
-      "synopsis": "Quando a luz vermelha do estúdio apagava, Silvio Santos deixava de existir e entrava em cena Senor Abravanel. Relatos diretos de executivos, família, colegas de estúdio e rivais revelam o empresário solitário, exigente e imprevisível longe das câmeras.",
+      "id": "BpuV8g61oDU",
+      "title": "Gugu vs. Faustão: A Disputa que Passou dos Limites",
+      "url": "https://www.youtube.com/watch?v=BpuV8g61oDU",
+      "thumb": "https://i.ytimg.com/vi/BpuV8g61oDU/maxresdefault.jpg",
+      "durationSec": 887,
+      "durationLabel": "14:47",
+      "views": 18770,
+      "likes": 265,
+      "publishedAt": "2026-12-03",
+      "publishedLabel": "03 dez 2026",
+      "categories": [
+        "SBT",
+        "Globo",
+        "RedeTV! & Band",
+        "Guerras da TV"
+      ],
+      "synopsis": "Em 23/02/2003, às 20h36, Globo e SBT dividiram a tela ao vivo para colocar Gugu Liberato e Fausto Silva cara a cara diante de 44 pontos no Ibope. Mas o Domingão do Faustão só existiu porque, anos antes, Silvio Santos voou até Roberto Marinho para desfazer um contrato já assinado com Gugu.",
       "chapters": [
-        {"title": "Abertura — Quando as Câmeras Apagavam", "sec": 0},
-        {"title": "Capítulo 1 — Silvio Santos vs. Senor Abravanel", "sec": 53},
-        {"title": "Capítulo 2 — A Pressão Fora das Câmeras", "sec": 302},
-        {"title": "Capítulo 3 — Muro com Muro, R$ 10 Milhões e Tel Aviv", "sec": 487},
-        {"title": "Capítulo 4 — O Dinheiro É de Quem?", "sec": 731},
-        {"title": "Capítulo 5 — O Código de Honra na Sombra", "sec": 834},
-        {"title": "A Carta Inédita — Os Segredos do Êxito", "sec": 1006}
+        {
+          "title": "Seis Minutos Que Pararam o Brasil",
+          "sec": 0
+        },
+        {
+          "title": "A Sala de Roberto Marinho",
+          "sec": 61
+        },
+        {
+          "title": "Escravos do Minuto a Minuto",
+          "sec": 209
+        },
+        {
+          "title": "Banheira, Sushi e o Almoço no Fasano",
+          "sec": 333
+        },
+        {
+          "title": "Guerrilha nos Estúdios",
+          "sec": 445
+        },
+        {
+          "title": "Seis Minutos Impossíveis",
+          "sec": 626
+        },
+        {
+          "title": "A Fita Que Encerrou a Guerra",
+          "sec": 742
+        }
       ]
     },
     {
@@ -127,118 +427,189 @@
       "thumb": "https://i.ytimg.com/vi/Vqm8HxYux4U/maxresdefault.jpg",
       "durationSec": 1139,
       "durationLabel": "18:59",
-      "views": 292005,
-      "likes": 3190,
+      "views": 344293,
+      "likes": 3580,
       "publishedAt": "2026-11-30",
       "publishedLabel": "30 nov 2026",
-      "categories": ["SBT"],
-      "synopsis": "Da saída de Jandaia do Sul com uma passagem paga pelo prefeito até a multa de R$ 44 milhões que levou Silvio Santos a um culto de domingo com Edir Macedo. Com relatos de Xaropinho, Marquito, Milene Pavorô, o tributo ao eterno Sombra e a construção do Grupo Massa.",
+      "categories": [
+        "SBT"
+      ],
+      "synopsis": "Por quase 30 anos, o Brasil conheceu o Ratinho pelo caos no palco e pelos exames de DNA. Mas a trajetória de Carlos Roberto Massa fora das câmeras vai muito além do barulho no estúdio: da saída de Jandaia do Sul com uma passagem paga pelo prefeito até a multa de R$ 44 milhões que levou Silvio Santos a um culto de domingo com Edir Macedo.",
       "chapters": [
-        {"title": "O Ratinho que a TV nunca mostrou", "sec": 0},
-        {"title": "De Jandaia do Sul à passagem paga pelo prefeito", "sec": 64},
-        {"title": "A multa de R$ 44 milhões e o culto com Edir Macedo", "sec": 264},
-        {"title": "O caos do DNA e a virada de paletó no SBT", "sec": 429},
-        {"title": "Xaropinho, Marquito, Pavorô e o eterno Sombra", "sec": 561},
-        {"title": "Sustos ao vivo e a generosidade longe das câmeras", "sec": 823},
-        {"title": "Do Kichute ao império bilionário do Grupo Massa", "sec": 975}
+        {
+          "title": "O Ratinho que a TV nunca mostrou",
+          "sec": 0
+        },
+        {
+          "title": "De Jandaia do Sul à passagem paga pelo prefeito",
+          "sec": 64
+        },
+        {
+          "title": "A multa de R$ 44 milhões e o culto com Edir Macedo",
+          "sec": 264
+        },
+        {
+          "title": "O caos do DNA e a virada de paletó no SBT",
+          "sec": 429
+        },
+        {
+          "title": "Xaropinho, Marquito, Pavorô e o eterno Sombra",
+          "sec": 561
+        },
+        {
+          "title": "Sustos ao vivo e a generosidade longe das câmeras",
+          "sec": 823
+        },
+        {
+          "title": "Do Kichute ao império bilionário do Grupo Massa",
+          "sec": 975
+        }
       ]
     },
     {
-      "id": "BpuV8g61oDU",
-      "title": "Gugu vs Faustão: A história real por trás do confronto",
-      "url": "https://www.youtube.com/watch?v=BpuV8g61oDU",
-      "thumb": "https://i.ytimg.com/vi/BpuV8g61oDU/maxresdefault.jpg",
-      "durationSec": 887,
-      "durationLabel": "14:47",
-      "views": 13786,
-      "likes": 195,
-      "publishedAt": "2026-12-03",
-      "publishedLabel": "03 dez 2026",
-      "categories": ["Globo", "SBT", "Guerras da TV"],
-      "synopsis": "Em 23/02/2003, às 20h36, Globo e SBT dividiram a tela ao vivo diante de 44 pontos no Ibope. Da ida de Silvio Santos a Roberto Marinho para desfazer o contrato de Gugu à guerrilha do minuto a minuto, até a fita que encerrou a Guerra dos Domingos.",
+      "id": "-g1QpMi6FRo",
+      "title": "Por que eles saíram? As brigas reais de A Praça é Nossa",
+      "url": "https://www.youtube.com/watch?v=-g1QpMi6FRo",
+      "thumb": "https://i.ytimg.com/vi/-g1QpMi6FRo/maxresdefault.jpg",
+      "durationSec": 912,
+      "durationLabel": "15:12",
+      "views": 529109,
+      "likes": 3222,
+      "publishedAt": "2026-11-28",
+      "publishedLabel": "28 nov 2026",
+      "categories": [
+        "SBT",
+        "RedeTV! & Band",
+        "Humor & Bastidores",
+        "Guerras da TV"
+      ],
+      "synopsis": "O banco mais famoso da televisão brasileira já foi palco de lágrimas reais de Silvio Santos — e de algumas das brigas, demissões e viradas mais duras dos bastidores da TV. Neste documentário, revelamos o que aconteceu longe das câmeras de A Praça é Nossa: da origem do banco com Manoel de Nóbrega e os 11 anos de silêncio com Silvio Santos...",
       "chapters": [
-        {"title": "Seis Minutos Que Pararam o Brasil", "sec": 0},
-        {"title": "A Sala de Roberto Marinho", "sec": 61},
-        {"title": "Escravos do Minuto a Minuto", "sec": 209},
-        {"title": "Banheira, Sushi e o Almoço no Fasano", "sec": 333},
-        {"title": "Guerrilha nos Estúdios", "sec": 445},
-        {"title": "Seis Minutos Impossíveis", "sec": 626},
-        {"title": "A Fita Que Encerrou a Guerra", "sec": 742}
+        {
+          "title": "Os bastidores secretos do banco mais famoso da TV",
+          "sec": 0
+        },
+        {
+          "title": "O banco era do pai e a estreia histórica com Silvio Santos",
+          "sec": 82
+        },
+        {
+          "title": "Os 11 anos de silêncio e a verdade revelada na enchente",
+          "sec": 211
+        },
+        {
+          "title": "A mágoa com Renato Aragão e a humildade de Ronald Golias",
+          "sec": 334
+        },
+        {
+          "title": "A guerra da Filó: Carlos Alberto vs. Gorete Milagres",
+          "sec": 470
+        },
+        {
+          "title": "As demissões que racharam a Praça: Batoré e Moacyr Franco",
+          "sec": 577
+        },
+        {
+          "title": "A debandada moderna e o dia em que ele parou João Plenário",
+          "sec": 662
+        },
+        {
+          "title": "O choque com influenciadores e o intocável do novo SBT",
+          "sec": 786
+        }
       ]
     },
     {
-      "id": "w87Un8Euhc8",
-      "title": "Quando a Globo Quase Perdeu Para o SBT",
-      "url": "https://www.youtube.com/watch?v=w87Un8Euhc8",
-      "thumb": "https://i.ytimg.com/vi/w87Un8Euhc8/sddefault.jpg",
-      "durationSec": 1228,
-      "durationLabel": "20:28",
-      "views": 12513,
-      "likes": 133,
-      "publishedAt": "2026-12-10",
-      "publishedLabel": "10 dez 2026",
-      "categories": ["Globo", "SBT", "Guerras da TV"],
-      "synopsis": "Entre o fim de 1997 e o fim de 2001, uma sequência improvável de saídas, perdas súbitas e jogadas de bastidor abriu a maior brecha da história — do racha na diretoria da Globo à Casa dos Artistas — e explica por que o trono acabou não mudando de mão.",
+      "id": "X6WehCMmjXA",
+      "title": "O Racha Interno Que Dividiu Os Trapalhões",
+      "url": "https://www.youtube.com/watch?v=X6WehCMmjXA",
+      "thumb": "https://i.ytimg.com/vi/X6WehCMmjXA/maxresdefault.jpg",
+      "durationSec": 926,
+      "durationLabel": "15:26",
+      "views": 498212,
+      "likes": 1906,
+      "publishedAt": "2026-11-26",
+      "publishedLabel": "26 nov 2026",
+      "categories": [
+        "Globo",
+        "Humor & Bastidores",
+        "Guerras da TV"
+      ],
+      "synopsis": "Por trás do palhaço mais amado do Brasil, existia um homem que colegas diziam exigir ser chamado de \"Dr. Renato\" — e uma disputa milionária que rachou Os Trapalhões diante da imprensa em 1983. Neste episódio do Sombra do Holofote, reunimos relatos diretos de quem viveu os bastidores por dentro: a capa da Veja que expôs a Granja Comary, a...",
       "chapters": [
-        {"title": "Abertura · A Rachadura na Fortaleza (1997–1998)", "sec": 0},
-        {"title": "O Contra-Ataque do SBT: Ratinho, Eduardo Lafon e a Guerra dos Domingos", "sec": 355},
-        {"title": "A Perda do Cérebro e o Golpe de Mestre: Casa dos Artistas", "sec": 689},
-        {"title": "Por Que o Trono Não Mudou de Mão: BBB, Novelas e a Máquina Industrial", "sec": 1015}
+        {
+          "title": "Por trás do palhaço mais amado do Brasil",
+          "sec": 0
+        },
+        {
+          "title": "A Capa da Veja que Acendeu o Estopim (1983)",
+          "sec": 67
+        },
+        {
+          "title": "A Emboscada no Teatro Fênix",
+          "sec": 192
+        },
+        {
+          "title": "A Guerra Fria dos Filmes e o Almoço de Beto Carrero",
+          "sec": 277
+        },
+        {
+          "title": "A Fama de \"Dr. Renato\" (Nizo Neto, Carlos Alberto e Faustão)",
+          "sec": 394
+        },
+        {
+          "title": "A Esquete Profética (1983 → 2008) e o Que Dedé Santana Revelou",
+          "sec": 592
+        }
       ]
     },
     {
-      "id": "3Pvc6N5FKaE",
-      "title": "Por Que o Casseta e Planeta Saiu do Ar",
-      "url": "https://www.youtube.com/watch?v=3Pvc6N5FKaE",
-      "thumb": "https://i.ytimg.com/vi/3Pvc6N5FKaE/maxresdefault.jpg",
-      "durationSec": 1143,
-      "durationLabel": "19:03",
-      "views": 8303,
-      "likes": 115,
-      "publishedAt": "2026-12-11",
-      "publishedLabel": "11 dez 2026",
-      "categories": ["Globo", "Humor & Bastidores"],
-      "synopsis": "Por quase 20 anos, o Casseta & Planeta, Urgente! dominou as terças da Globo com 40 pontos. Por trás das Organizações Tabajara e Seu Creysson: os vetos da emissora, a perda repentina de Bussunda em 2006, o erro triplo de 2012 e o sumiço do acervo.",
+      "id": "YM7T-w04NTI",
+      "title": "Silvio Santos vs. Senor Abravanel: O Homem Além da TV",
+      "url": "https://www.youtube.com/watch?v=YM7T-w04NTI",
+      "thumb": "https://i.ytimg.com/vi/YM7T-w04NTI/maxresdefault.jpg",
+      "durationSec": 1052,
+      "durationLabel": "17:32",
+      "views": 317745,
+      "likes": 3285,
+      "publishedAt": "2026-11-24",
+      "publishedLabel": "24 nov 2026",
+      "categories": [
+        "SBT",
+        "Globo"
+      ],
+      "synopsis": "Quando a luz vermelha do estúdio apagava, Silvio Santos deixava de existir — e entrava em cena Senor Abravanel, um empresário solitário, exigente nos mínimos detalhes e imprevisível nas grandes decisões. Neste documentário do Sombra do Holofote, reunimos relatos diretos de quem conviveu com ele longe das câmeras — executivos, família,...",
       "chapters": [
-        {"title": "O Apagamento", "sec": 0},
-        {"title": "Do Bar da UFRJ à Vingança a Tim Maia (1978–1991)", "sec": 63},
-        {"title": "A Engenharia das Terças e o Fenômeno Tabajara (1992–2002)", "sec": 229},
-        {"title": "Os Vetos da Globo, o Politicamente Correto e os Socos (2001–2007)", "sec": 431},
-        {"title": "40 Pontos, o Cinema e a Manhã em Munique (2003–2006)", "sec": 618},
-        {"title": "A Queda de 40 para 23 Pontos (2006–2010)", "sec": 807},
-        {"title": "O Erro Triplo de 2012 e o Racha Entre Amigos (2012–2019)", "sec": 886},
-        {"title": "Quem Apagou o Casseta & Planeta? (2020–Hoje)", "sec": 982}
+        {
+          "title": "Abertura — Quando as Câmeras Apagavam",
+          "sec": 0
+        },
+        {
+          "title": "Capítulo 1 — Silvio Santos vs. Senor Abravanel",
+          "sec": 53
+        },
+        {
+          "title": "Capítulo 2 — A Pressão Fora das Câmeras",
+          "sec": 302
+        },
+        {
+          "title": "Capítulo 3 — Muro com Muro, R$ 10 Milhões e Tel Aviv",
+          "sec": 487
+        },
+        {
+          "title": "Capítulo 4 — O Dinheiro É de Quem?",
+          "sec": 731
+        },
+        {
+          "title": "Capítulo 5 — O Código de Honra na Sombra",
+          "sec": 834
+        },
+        {
+          "title": "A Carta Inédita — Os Segredos do Êxito",
+          "sec": 1006
+        }
       ]
     }
   ],
-  "shorts": [
-    {
-      "id": "a6BWgn6f9M0",
-      "title": "NÃO FOI ACIDENTE: o segredo de 10 anos da queda de Silvio Santos",
-      "url": "https://www.youtube.com/watch?v=a6BWgn6f9M0",
-      "thumb": "https://i.ytimg.com/vi/a6BWgn6f9M0/maxresdefault.jpg",
-      "duration": "0:45"
-    },
-    {
-      "id": "tOoyt3FXduM",
-      "title": "\"Tem que ser Dr. Renato\": o que Nizo Neto, Carlos Alberto e Dedé revelaram...",
-      "url": "https://www.youtube.com/watch?v=tOoyt3FXduM",
-      "thumb": "https://i.ytimg.com/vi/tOoyt3FXduM/maxresdefault.jpg",
-      "duration": "0:55"
-    },
-    {
-      "id": "rYAVEmBzA1g",
-      "title": "A emboscada de 1983 que quase acabou com Os Trapalhões...",
-      "url": "https://www.youtube.com/watch?v=rYAVEmBzA1g",
-      "thumb": "https://i.ytimg.com/vi/rYAVEmBzA1g/maxresdefault.jpg",
-      "duration": "0:51"
-    },
-    {
-      "id": "DARgis_gdpk",
-      "title": "Em 1983 Os Trapalhões previram o próprio futuro...",
-      "url": "https://www.youtube.com/watch?v=DARgis_gdpk",
-      "thumb": "https://i.ytimg.com/vi/DARgis_gdpk/maxresdefault.jpg",
-      "duration": "0:59"
-    }
-  ]
+  "shorts": []
 }

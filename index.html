@@ -176,17 +176,27 @@
           <div class="flex flex-wrap items-center gap-3 pt-1">
             <a
               href="#catalogo"
-              class="inline-flex items-center gap-2.5 rounded-xl bg-gold px-6 py-3.5 text-sm font-bold text-noir hover:bg-spotlight transition shadow-lg"
+              class="inline-flex items-center gap-2.5 rounded-xl bg-gold px-6 py-3.5 text-sm font-extrabold text-noir hover:bg-spotlight transition shadow-lg"
             >
-              <i data-lucide="film" class="h-4 w-4"></i>
-              <span>Explorar Documentários</span>
+              <i data-lucide="play" class="h-4 w-4 fill-current"></i>
+              <span>Assistir Documentários</span>
             </a>
-            <a
-              href="#ebooks"
-              class="inline-flex items-center gap-2 rounded-xl border border-gold/45 bg-surface/80 px-6 py-3.5 text-sm font-semibold text-gold hover:bg-gold/15 transition backdrop-blur-sm"
+            <button
+              type="button"
+              data-open-ebook="ebook-gratis-bastidores"
+              class="inline-flex items-center gap-2 rounded-xl border border-gold/60 bg-gold/15 px-5 py-3.5 text-sm font-bold text-gold hover:bg-gold/25 transition backdrop-blur-sm"
             >
-              <i data-lucide="book-marked" class="h-4 w-4"></i>
-              <span>E-books &amp; Dossiês</span>
+              <i data-lucide="gift" class="h-4 w-4"></i>
+              <span>Baixar E-book Grátis</span>
+            </button>
+            <a
+              href="https://chat.whatsapp.com/FGI24bqp0y21Zbr6XEwdDm"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-2 rounded-xl border border-emerald-500/45 bg-emerald-500/10 px-5 py-3.5 text-sm font-bold text-emerald-300 hover:bg-emerald-500/20 transition backdrop-blur-sm"
+            >
+              <i data-lucide="flame" class="h-4 w-4"></i>
+              <span>Grupo de Ofertas</span>
             </a>
           </div>
         </div>
@@ -242,6 +252,70 @@
               </button>
             </div>
           </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Barra de Redes Sociais Oficiais & Acesso Rápido (Alta Visibilidade) -->
+  <section aria-label="Redes Sociais e Comunidade" class="border-b border-white/10 bg-surface/90 backdrop-blur-sm">
+    <div class="mx-auto max-w-7xl px-4 py-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-3">
+        <div class="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-gold">
+          <i data-lucide="sparkles" class="h-4 w-4"></i>
+          <span>Acompanhe e faça parte da comunidade:</span>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2.5">
+          <a
+            href="https://www.youtube.com/@SombradoHolofote?sub_confirmation=1"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-2 rounded-full border border-red-500/40 bg-red-500/10 px-3.5 py-1.5 text-xs font-bold text-red-300 hover:bg-red-500/20 hover:border-red-400 transition"
+          >
+            <i data-lucide="youtube" class="h-3.5 w-3.5"></i>
+            <span>YouTube</span>
+          </a>
+
+          <a
+            href="https://www.instagram.com/sombradoholofote"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-2 rounded-full border border-pink-500/40 bg-pink-500/10 px-3.5 py-1.5 text-xs font-bold text-pink-300 hover:bg-pink-500/20 hover:border-pink-400 transition"
+          >
+            <i data-lucide="instagram" class="h-3.5 w-3.5"></i>
+            <span>Instagram</span>
+          </a>
+
+          <a
+            href="https://www.facebook.com/search/top?q=Sombra%20do%20Holofote"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-2 rounded-full border border-blue-500/40 bg-blue-500/10 px-3.5 py-1.5 text-xs font-bold text-blue-300 hover:bg-blue-500/20 hover:border-blue-400 transition"
+          >
+            <i data-lucide="globe" class="h-3.5 w-3.5"></i>
+            <span>Facebook</span>
+          </a>
+
+          <a
+            href="https://chat.whatsapp.com/FGI24bqp0y21Zbr6XEwdDm"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-2 rounded-full border border-emerald-500/50 bg-emerald-500/15 px-3.5 py-1.5 text-xs font-extrabold text-emerald-300 hover:bg-emerald-500/25 transition"
+          >
+            <span class="h-2 w-2 rounded-full bg-emerald-400 animate-pulse"></span>
+            <i data-lucide="message-circle" class="h-3.5 w-3.5"></i>
+            <span>Holofote de Ofertas (WhatsApp)</span>
+          </a>
+
+          <button
+            type="button"
+            data-open-ebook="ebook-gratis-bastidores"
+            class="inline-flex items-center gap-2 rounded-full border border-gold/50 bg-gold/15 px-3.5 py-1.5 text-xs font-extrabold text-gold hover:bg-gold/25 transition"
+          >
+            <i data-lucide="book-marked" class="h-3.5 w-3.5"></i>
+            <span>E-book Grátis</span>
+          </button>
         </div>
       </div>
     </div>
@@ -307,6 +381,43 @@
       >
         Mostrar todos os episódios
       </button>
+    </div>
+  </section>
+
+  <!-- Ponte Fluida de Conversão: E-book Grátis + Holofote de Ofertas -->
+  <section class="mx-auto max-w-7xl px-4 pb-12 sm:px-6 lg:px-8">
+    <div class="rounded-2xl border border-gold/35 bg-gradient-to-r from-[#1E1810] via-surface to-[#0F1B14] p-5 sm:p-6 flex flex-col lg:flex-row lg:items-center justify-between gap-5 shadow-xl">
+      <div class="flex items-start sm:items-center gap-4">
+        <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-gold/15 border border-gold/40 text-gold">
+          <i data-lucide="sparkles" class="h-6 w-6"></i>
+        </div>
+        <div>
+          <span class="block text-[11px] font-bold uppercase tracking-widest text-gold">Leve o Sombra do Holofote com você</span>
+          <h3 class="text-base sm:text-lg font-extrabold text-ivory mt-0.5">
+            Quer os bastidores que não couberam nos vídeos + cupons reais todo dia?
+          </h3>
+          <p class="text-xs text-muted mt-0.5">Baixe nosso Dossiê gratuito em PDF ou entre no grupo silenciado do Holofote de Ofertas no WhatsApp.</p>
+        </div>
+      </div>
+      <div class="flex flex-wrap items-center gap-2.5 shrink-0">
+        <button
+          type="button"
+          data-open-ebook="ebook-gratis-bastidores"
+          class="inline-flex items-center gap-2 rounded-xl bg-gold px-4 py-2.5 text-xs font-extrabold text-noir hover:bg-spotlight transition"
+        >
+          <i data-lucide="download" class="h-4 w-4"></i>
+          <span>Baixar E-book Grátis</span>
+        </button>
+        <a
+          href="https://chat.whatsapp.com/FGI24bqp0y21Zbr6XEwdDm"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center gap-2 rounded-xl border border-emerald-500/50 bg-emerald-500/15 px-4 py-2.5 text-xs font-extrabold text-emerald-300 hover:bg-emerald-500/25 transition"
+        >
+          <i data-lucide="flame" class="h-4 w-4"></i>
+          <span>Entrar nas Ofertas</span>
+        </a>
+      </div>
     </div>
   </section>
 
@@ -803,6 +914,38 @@
     </div>
   </div>
 
+  <!-- Barra Flutuante Discreta de Conversão (E-book + Ofertas) -->
+  <div
+    id="floatingCtaBar"
+    class="fixed bottom-4 left-1/2 -translate-x-1/2 z-40 hidden items-center gap-2 rounded-full border border-gold/45 bg-noir/95 px-3 py-2 shadow-2xl backdrop-blur-md max-w-[95vw]"
+  >
+    <button
+      type="button"
+      data-open-ebook="ebook-gratis-bastidores"
+      class="inline-flex items-center gap-1.5 rounded-full bg-gold px-3.5 py-1.5 text-xs font-extrabold text-noir hover:bg-spotlight transition whitespace-nowrap"
+    >
+      <i data-lucide="gift" class="h-3.5 w-3.5"></i>
+      <span>E-book Grátis</span>
+    </button>
+    <a
+      href="https://chat.whatsapp.com/FGI24bqp0y21Zbr6XEwdDm"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="inline-flex items-center gap-1.5 rounded-full border border-emerald-500/50 bg-emerald-500/15 px-3.5 py-1.5 text-xs font-bold text-emerald-300 hover:bg-emerald-500/25 transition whitespace-nowrap"
+    >
+      <i data-lucide="flame" class="h-3.5 w-3.5"></i>
+      <span>Ofertas</span>
+    </a>
+    <button
+      id="dismissFloatingBarBtn"
+      type="button"
+      aria-label="Fechar barra rápida"
+      class="flex h-7 w-7 items-center justify-center rounded-full text-muted hover:text-ivory hover:bg-white/10 transition"
+    >
+      <i data-lucide="x" class="h-3.5 w-3.5"></i>
+    </button>
+  </div>
+
   <!-- Toast Notification -->
   <div
     id="toast"
@@ -820,7 +963,7 @@
     // Cole aqui a URL do seu Google Apps Script (veja scripts/google_sheets_leads.gs)
     // e o link direto do seu E-book gratuito em PDF (Google Drive / Cloudflare)
     // =========================================================================
-    const LEAD_WEBHOOK_URL = '';
+    const LEAD_WEBHOOK_URL = 'https://script.google.com/macros/s/AKfycbxUFdf39CJNgcS6ORKw69N7LjhasNlpg2_hG3Dg3Oe49togDJWzJeIa3j5CXcsqBfH_/exec';
     const EBOOK_DOWNLOAD_URL = '';
 
     // Catálogo de E-books (Gratuitos e Pagos).
@@ -1504,7 +1647,7 @@
     // =========================================================================
     // 5. EPISODE DOSSIER MODAL
     // =========================================================================
-    function openModal(videoId) {
+    function openModal(videoId, startSec = 0, autoplay = false) {
       const ep = EPISODES.find((item) => item.id === videoId);
       if (!ep) return;
       state.activeModalId = videoId;
@@ -1513,23 +1656,47 @@
       const modal = document.getElementById('episodeModal');
       const body = document.getElementById('modalBody');
 
+      const embedUrl = `https://www.youtube.com/embed/${ep.id}?start=${startSec}&rel=0${autoplay ? '&autoplay=1' : ''}`;
+
       body.innerHTML = `
         <div class="relative aspect-video w-full bg-noir overflow-hidden rounded-t-2xl">
-          <img src="${ep.thumb}" alt="${escapeHtml(ep.title)}" class="h-full w-full object-cover" />
-          <div class="absolute inset-0 bg-gradient-to-t from-surface via-black/35 to-transparent"></div>
-          <div class="absolute bottom-4 left-5 right-5 flex flex-wrap items-end justify-between gap-3">
-            <div>
-              <span class="inline-block rounded-full bg-gold px-3 py-0.5 text-[11px] font-extrabold text-noir mb-2">
-                DOSSIÊ OFICIAL · ${ep.durationLabel}
-              </span>
-              <h3 id="modalTitle" class="text-xl sm:text-2xl font-extrabold text-ivory leading-tight">
-                ${escapeHtml(ep.title)}
-              </h3>
-            </div>
-          </div>
+          ${
+            autoplay || startSec > 0
+              ? `<iframe
+                  id="modalYoutubeFrame"
+                  src="${embedUrl}"
+                  title="${escapeHtml(ep.title)}"
+                  class="h-full w-full"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowfullscreen
+                ></iframe>`
+              : `<img src="${ep.thumb}" alt="${escapeHtml(ep.title)}" class="h-full w-full object-cover" />
+                 <div class="absolute inset-0 bg-gradient-to-t from-surface via-black/40 to-black/20"></div>
+                 <button
+                   type="button"
+                   id="modalPlayInlineBtn"
+                   class="absolute inset-0 flex flex-col items-center justify-center gap-3 group"
+                 >
+                   <span class="flex h-16 w-16 items-center justify-center rounded-full bg-gold text-noir shadow-2xl group-hover:scale-110 group-hover:bg-spotlight transition">
+                     <i data-lucide="play" class="h-7 w-7 fill-current ml-1"></i>
+                   </span>
+                   <span class="rounded-full bg-black/75 border border-gold/40 px-3.5 py-1 text-xs font-bold text-ivory backdrop-blur-sm">
+                     Assistir aqui na página · ${ep.durationLabel}
+                   </span>
+                 </button>`
+          }
         </div>
 
-        <div class="p-5 sm:p-7 space-y-6">
+        <div class="p-5 sm:p-7 space-y-5">
+          <div>
+            <span class="inline-block rounded-full bg-gold/15 border border-gold/40 px-3 py-0.5 text-[11px] font-extrabold text-gold mb-2">
+              DOSSIÊ OFICIAL · ${ep.durationLabel}
+            </span>
+            <h3 id="modalTitle" class="text-xl sm:text-2xl font-extrabold text-ivory leading-tight">
+              ${escapeHtml(ep.title)}
+            </h3>
+          </div>
+
           <div class="flex flex-wrap items-center gap-3 text-xs text-muted border-b border-white/10 pb-4">
             <span class="inline-flex items-center gap-1.5 font-bold text-gold">
               <i data-lucide="eye" class="h-4 w-4"></i> ${formatExactNumber(ep.views)} visualizações
@@ -1548,17 +1715,16 @@
 
           <div>
             <h4 class="text-xs font-bold uppercase tracking-widest text-gold mb-3">
-              Linha do Tempo — Clique no capítulo para ir direto ao minuto exato
+              Linha do Tempo — Clique no capítulo para pular direto no player acima
             </h4>
             <div class="space-y-2">
               ${ep.chapters
                 .map(
                   (ch, idx) => `
-                    <a
-                      href="${ep.url}&t=${ch.sec}s"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      class="flex items-center justify-between gap-3 rounded-xl border border-white/10 bg-noir/70 px-4 py-2.5 hover:border-gold/60 transition group"
+                    <button
+                      type="button"
+                      data-jump-sec="${ch.sec}"
+                      class="w-full text-left flex items-center justify-between gap-3 rounded-xl border border-white/10 bg-noir/70 px-4 py-2.5 hover:border-gold/60 transition group"
                     >
                       <div class="flex items-center gap-3 min-w-0">
                         <span class="rounded bg-gold/15 px-2 py-0.5 text-xs font-mono font-bold text-gold shrink-0">
@@ -1568,11 +1734,36 @@
                           ${idx + 1}. ${escapeHtml(ch.title)}
                         </span>
                       </div>
-                      <i data-lucide="external-link" class="h-3.5 w-3.5 text-muted group-hover:text-gold shrink-0"></i>
-                    </a>
+                      <i data-lucide="play-circle" class="h-4 w-4 text-muted group-hover:text-gold shrink-0"></i>
+                    </button>
                   `
                 )
                 .join('')}
+            </div>
+          </div>
+
+          <!-- Fluid Conversion Strip inside Modal -->
+          <div class="rounded-xl border border-gold/30 bg-gradient-to-r from-[#1D1810] to-[#111C15] p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div>
+              <span class="block text-[11px] font-bold uppercase tracking-wider text-gold">Continue explorando os bastidores</span>
+              <p class="text-xs text-ivory/85 mt-0.5">Baixe nosso E-book Gratuito ou entre no Holofote de Ofertas no WhatsApp.</p>
+            </div>
+            <div class="flex flex-wrap items-center gap-2 shrink-0">
+              <button
+                type="button"
+                id="modalOpenEbookBtn"
+                class="inline-flex items-center gap-1.5 rounded-lg bg-gold px-3.5 py-2 text-xs font-extrabold text-noir hover:bg-spotlight transition"
+              >
+                <i data-lucide="gift" class="h-3.5 w-3.5"></i> E-book Grátis
+              </button>
+              <a
+                href="https://chat.whatsapp.com/FGI24bqp0y21Zbr6XEwdDm"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-1.5 rounded-lg border border-emerald-500/50 bg-emerald-500/15 px-3.5 py-2 text-xs font-bold text-emerald-300 hover:bg-emerald-500/25 transition"
+              >
+                <i data-lucide="flame" class="h-3.5 w-3.5"></i> Ofertas
+              </a>
             </div>
           </div>
 
@@ -1581,15 +1772,15 @@
               href="${ep.url}"
               target="_blank"
               rel="noopener noreferrer"
-              class="inline-flex items-center gap-2 rounded-xl bg-gold px-5 py-3 text-xs sm:text-sm font-extrabold text-noir hover:bg-spotlight transition"
+              class="inline-flex items-center gap-2 rounded-xl border border-white/15 bg-card px-4 py-2.5 text-xs font-bold text-ivory hover:border-gold/60 hover:text-gold transition"
             >
-              <i data-lucide="youtube" class="h-4 w-4"></i>
-              <span>Assistir Completo no YouTube</span>
+              <i data-lucide="youtube" class="h-4 w-4 text-red-400"></i>
+              <span>Abrir no YouTube</span>
             </a>
             <button
               type="button"
               id="modalCopyLinkBtn"
-              class="inline-flex items-center gap-2 rounded-xl border border-white/15 bg-card px-4 py-3 text-xs font-semibold text-ivory hover:border-gold/60 hover:text-gold transition"
+              class="inline-flex items-center gap-2 rounded-xl border border-white/15 bg-card px-4 py-2.5 text-xs font-semibold text-ivory hover:border-gold/60 hover:text-gold transition"
             >
               <i data-lucide="share-2" class="h-4 w-4"></i>
               <span>Copiar link</span>
@@ -1597,7 +1788,7 @@
             <button
               type="button"
               id="modalSaveBtn"
-              class="inline-flex items-center gap-2 rounded-xl border px-4 py-3 text-xs font-semibold transition ${
+              class="inline-flex items-center gap-2 rounded-xl border px-4 py-2.5 text-xs font-semibold transition ${
                 isSaved
                   ? 'border-gold bg-gold/15 text-gold'
                   : 'border-white/15 bg-card text-ivory hover:border-gold/60 hover:text-gold'
@@ -1614,13 +1805,33 @@
       modal.classList.add('flex');
       document.body.style.overflow = 'hidden';
 
+      const playInlineBtn = document.getElementById('modalPlayInlineBtn');
+      if (playInlineBtn) {
+        playInlineBtn.addEventListener('click', () => openModal(ep.id, 0, true));
+      }
+
+      body.querySelectorAll('[data-jump-sec]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const sec = Number(btn.getAttribute('data-jump-sec')) || 0;
+          openModal(ep.id, sec, true);
+        });
+      });
+
+      const modalEbookBtn = document.getElementById('modalOpenEbookBtn');
+      if (modalEbookBtn) {
+        modalEbookBtn.addEventListener('click', () => {
+          closeModal();
+          openEbookModal('ebook-gratis-bastidores');
+        });
+      }
+
       document.getElementById('modalCopyLinkBtn').addEventListener('click', () => {
         copyText(ep.url, 'Link do documentário copiado!');
       });
 
       document.getElementById('modalSaveBtn').addEventListener('click', () => {
         toggleSaveEpisode(ep.id);
-        openModal(ep.id);
+        openModal(ep.id, startSec, autoplay);
       });
 
       refreshIcons();
@@ -1628,8 +1839,10 @@
 
     function closeModal() {
       const modal = document.getElementById('episodeModal');
+      const body = document.getElementById('modalBody');
       modal.classList.add('hidden');
       modal.classList.remove('flex');
+      if (body) body.innerHTML = '';
       document.body.style.overflow = '';
       state.activeModalId = null;
     }
@@ -1802,11 +2015,20 @@
                 <i data-lucide="rotate-ccw" class="h-3.5 w-3.5"></i>
                 <span>Jogar novamente</span>
               </button>
-              <a
-                href="#catalogo"
-                class="inline-flex items-center gap-2 rounded-xl border border-white/15 bg-noir px-4 py-2.5 text-xs font-semibold text-ivory hover:border-gold/60 hover:text-gold transition"
+              <button
+                type="button"
+                data-open-ebook="ebook-gratis-bastidores"
+                class="inline-flex items-center gap-2 rounded-xl border border-gold/50 bg-gold/15 px-4 py-2.5 text-xs font-bold text-gold hover:bg-gold/25 transition"
               >
-                Ver os documentários
+                <i data-lucide="gift" class="h-3.5 w-3.5"></i> Baixar E-book Grátis
+              </button>
+              <a
+                href="https://chat.whatsapp.com/FGI24bqp0y21Zbr6XEwdDm"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-2 rounded-xl border border-emerald-500/50 bg-emerald-500/15 px-4 py-2.5 text-xs font-bold text-emerald-300 hover:bg-emerald-500/25 transition"
+              >
+                <i data-lucide="flame" class="h-3.5 w-3.5"></i> Grupo de Ofertas
               </a>
             </div>
           </div>
@@ -2252,8 +2474,26 @@
       renderEbooks();
       renderQuiz();
       renderSuggestions();
-      refreshIcons();
       loadLiveCatalog();
+      // Floating CTA bar appears gently on scroll
+      let floatingDismissed = false;
+      const floatingBar = document.getElementById('floatingCtaBar');
+      const dismissBtn = document.getElementById('dismissFloatingBarBtn');
+      if (dismissBtn && floatingBar) {
+        dismissBtn.addEventListener('click', () => {
+          floatingDismissed = true;
+          floatingBar.classList.add('hidden');
+          floatingBar.classList.remove('flex');
+        });
+        window.addEventListener('scroll', () => {
+          if (floatingDismissed) return;
+          const show = window.scrollY > 420;
+          floatingBar.classList.toggle('hidden', !show);
+          floatingBar.classList.toggle('flex', show);
+        }, { passive: true });
+      }
+
+      refreshIcons();
     });
   </script>
 </body>

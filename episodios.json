@@ -1,11 +1,51 @@
 {
-  "updatedAt": "2026-12-25T03:16:05.579115+00:00",
+  "updatedAt": "2026-12-25T15:31:54.229056+00:00",
   "channel": {
     "id": "UCkfTNU7T5mUPF2XICoclcLw",
     "handle": "@SombradoHolofote",
-    "subscribersLabel": "9,17K"
+    "subscribersLabel": "9,25K"
   },
   "episodes": [
+    {
+      "id": "VFhtIkQ0uOk",
+      "title": "A Globo Desistiu do Sítio do Picapau Amarelo",
+      "url": "https://www.youtube.com/watch?v=VFhtIkQ0uOk",
+      "thumb": "https://i.ytimg.com/vi/VFhtIkQ0uOk/maxresdefault.jpg",
+      "durationSec": 1383,
+      "durationLabel": "23:03",
+      "views": 566,
+      "likes": 29,
+      "publishedAt": "2026-12-25",
+      "publishedLabel": "25 dez 2026",
+      "categories": [
+        "SBT",
+        "Globo",
+        "RedeTV! & Band"
+      ],
+      "synopsis": "O Sítio do Picapau Amarelo nasceu na Globo para durar só dois anos, mas ficou quase uma década inteira no ar em Barra de Guaratiba e voltou em 2001 no Projac para marcar outra geração. Neste documentário do Sombra do Holofote, revelamos os bastidores reais das duas fases na Globo: a troca de última hora entre Tonico Pereira e André...",
+      "chapters": [
+        {
+          "title": "O clássico que acabou duas vezes",
+          "sec": 0
+        },
+        {
+          "title": "O Sítio de verdade (1952–1980)",
+          "sec": 50
+        },
+        {
+          "title": "O preço da fantasia e o fim da era de ouro (1977–1986)",
+          "sec": 423
+        },
+        {
+          "title": "A volta no Projac e o erro de 2007 (2001–2007)",
+          "sec": 709
+        },
+        {
+          "title": "A casa restaurada e o legado (2019–2026)",
+          "sec": 1133
+        }
+      ]
+    },
     {
       "id": "p6Rb0Xk8MTM",
       "title": "O Que Está Quebrando a TV Aberta | Especial",
@@ -13,8 +53,8 @@
       "thumb": "https://i.ytimg.com/vi/p6Rb0Xk8MTM/maxresdefault.jpg",
       "durationSec": 1919,
       "durationLabel": "31:59",
-      "views": 17930,
-      "likes": 378,
+      "views": 20418,
+      "likes": 428,
       "publishedAt": "2026-12-22",
       "publishedLabel": "22 dez 2026",
       "categories": [
@@ -67,8 +107,8 @@
       "thumb": "https://i.ytimg.com/vi/TGDTBWqkuEY/maxresdefault.jpg",
       "durationSec": 1280,
       "durationLabel": "21:20",
-      "views": 69222,
-      "likes": 842,
+      "views": 73347,
+      "likes": 892,
       "publishedAt": "2026-12-20",
       "publishedLabel": "20 dez 2026",
       "categories": [
@@ -113,8 +153,8 @@
       "thumb": "https://i.ytimg.com/vi/FpTOMK9magw/maxresdefault.jpg",
       "durationSec": 1030,
       "durationLabel": "17:10",
-      "views": 120931,
-      "likes": 815,
+      "views": 127929,
+      "likes": 858,
       "publishedAt": "2026-12-18",
       "publishedLabel": "18 dez 2026",
       "categories": [
@@ -155,8 +195,8 @@
       "thumb": "https://i.ytimg.com/vi/eLYd8GVdrxM/maxresdefault.jpg",
       "durationSec": 1342,
       "durationLabel": "22:22",
-      "views": 83705,
-      "likes": 990,
+      "views": 85337,
+      "likes": 1005,
       "publishedAt": "2026-12-16",
       "publishedLabel": "16 dez 2026",
       "categories": [
@@ -201,8 +241,8 @@
       "thumb": "https://i.ytimg.com/vi/L55ze5aXM6w/maxresdefault.jpg",
       "durationSec": 1257,
       "durationLabel": "20:57",
-      "views": 130915,
-      "likes": 1927,
+      "views": 132426,
+      "likes": 1961,
       "publishedAt": "2026-12-14",
       "publishedLabel": "14 dez 2026",
       "categories": [
@@ -246,8 +286,8 @@
       "thumb": "https://i.ytimg.com/vi/3Pvc6N5FKaE/maxresdefault.jpg",
       "durationSec": 1143,
       "durationLabel": "19:03",
-      "views": 525957,
-      "likes": 5714,
+      "views": 538343,
+      "likes": 5828,
       "publishedAt": "2026-12-11",
       "publishedLabel": "11 dez 2026",
       "categories": [
@@ -300,8 +340,8 @@
       "thumb": "https://i.ytimg.com/vi/w87Un8Euhc8/maxresdefault.jpg",
       "durationSec": 1228,
       "durationLabel": "20:28",
-      "views": 24256,
-      "likes": 302,
+      "views": 24455,
+      "likes": 305,
       "publishedAt": "2026-12-10",
       "publishedLabel": "10 dez 2026",
       "categories": [
@@ -337,8 +377,8 @@
       "thumb": "https://i.ytimg.com/vi/3cjzsvdR_Ww/maxresdefault.jpg",
       "durationSec": 1379,
       "durationLabel": "22:59",
-      "views": 1158694,
-      "likes": 13199,
+      "views": 1166931,
+      "likes": 13280,
       "publishedAt": "2026-12-08",
       "publishedLabel": "08 dez 2026",
       "categories": [
@@ -383,8 +423,8 @@
       "thumb": "https://i.ytimg.com/vi/gOHk8sbBbHo/maxresdefault.jpg",
       "durationSec": 1203,
       "durationLabel": "20:03",
-      "views": 542037,
-      "likes": 5930,
+      "views": 545012,
+      "likes": 5957,
       "publishedAt": "2026-12-06",
       "publishedLabel": "06 dez 2026",
       "categories": [
@@ -432,8 +472,8 @@
       "thumb": "https://i.ytimg.com/vi/BpuV8g61oDU/maxresdefault.jpg",
       "durationSec": 887,
       "durationLabel": "14:47",
-      "views": 23714,
-      "likes": 335,
+      "views": 25271,
+      "likes": 350,
       "publishedAt": "2026-12-03",
       "publishedLabel": "03 dez 2026",
       "categories": [
@@ -481,8 +521,8 @@
       "thumb": "https://i.ytimg.com/vi/Vqm8HxYux4U/maxresdefault.jpg",
       "durationSec": 1139,
       "durationLabel": "18:59",
-      "views": 355530,
-      "likes": 3687,
+      "views": 357477,
+      "likes": 3700,
       "publishedAt": "2026-11-30",
       "publishedLabel": "30 nov 2026",
       "categories": [
@@ -527,7 +567,7 @@
       "thumb": "https://i.ytimg.com/vi/-g1QpMi6FRo/maxresdefault.jpg",
       "durationSec": 912,
       "durationLabel": "15:12",
-      "views": 531335,
+      "views": 531683,
       "likes": 3246,
       "publishedAt": "2026-11-28",
       "publishedLabel": "28 nov 2026",
@@ -580,8 +620,8 @@
       "thumb": "https://i.ytimg.com/vi/X6WehCMmjXA/maxresdefault.jpg",
       "durationSec": 926,
       "durationLabel": "15:26",
-      "views": 499425,
-      "likes": 1924,
+      "views": 499596,
+      "likes": 1926,
       "publishedAt": "2026-11-26",
       "publishedLabel": "26 nov 2026",
       "categories": [
@@ -624,8 +664,8 @@
       "thumb": "https://i.ytimg.com/vi/YM7T-w04NTI/maxresdefault.jpg",
       "durationSec": 1052,
       "durationLabel": "17:32",
-      "views": 321284,
-      "likes": 3319,
+      "views": 321623,
+      "likes": 3325,
       "publishedAt": "2026-11-24",
       "publishedLabel": "24 nov 2026",
       "categories": [

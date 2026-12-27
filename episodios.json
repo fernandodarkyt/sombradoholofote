@@ -1,11 +1,56 @@
 {
-  "updatedAt": "2026-12-27T03:14:52.485017+00:00",
+  "updatedAt": "2026-12-27T15:23:00.476387+00:00",
   "channel": {
     "id": "UCkfTNU7T5mUPF2XICoclcLw",
     "handle": "@SombradoHolofote",
-    "subscribersLabel": "9,66K"
+    "subscribersLabel": "9,76K"
   },
   "episodes": [
+    {
+      "id": "cZnuuisKUV4",
+      "title": "Como o Sai de Baixo derrubou Silvio Santos",
+      "url": "https://www.youtube.com/watch?v=cZnuuisKUV4",
+      "thumb": "https://i.ytimg.com/vi/cZnuuisKUV4/maxresdefault.jpg",
+      "durationSec": 1054,
+      "durationLabel": "17:34",
+      "views": 1296,
+      "likes": 65,
+      "publishedAt": "2026-12-27",
+      "publishedLabel": "27 dez 2026",
+      "categories": [
+        "SBT",
+        "Globo",
+        "Humor & Bastidores",
+        "Guerras da TV"
+      ],
+      "synopsis": "Em 1996, a Globo perdia feio no fim da noite de domingo para o SBT e decidiu apostar numa ideia improvável: colocar seis grandes nomes da comédia num teatro de São Paulo, gravar tudo em um único dia e torcer para dar certo. O Sai de Baixo virou o placar em duas semanas — mas, atrás da cortina do Teatro Procópio Ferreira, o clima...",
+      "chapters": [
+        {
+          "title": "A virada de domingo na Globo",
+          "sec": 0
+        },
+        {
+          "title": "O projeto preguiçoso que virou guerra dominical",
+          "sec": 68
+        },
+        {
+          "title": "O caos no palco e o memorando do Boni",
+          "sec": 204
+        },
+        {
+          "title": "O racha atrás da cortina: Cláudia Jimenez e Tom Cavalcante",
+          "sec": 361
+        },
+        {
+          "title": "Sufocados no auge: o fim em 2002 e os retornos",
+          "sec": 659
+        },
+        {
+          "title": "O teatro fechado, quem ficou e o julgamento de hoje",
+          "sec": 800
+        }
+      ]
+    },
     {
       "id": "VFhtIkQ0uOk",
       "title": "O que o elenco sofreu no Sítio do Picapau Amarelo",
@@ -13,8 +58,8 @@
       "thumb": "https://i.ytimg.com/vi/VFhtIkQ0uOk/maxresdefault.jpg",
       "durationSec": 1383,
       "durationLabel": "23:03",
-      "views": 20447,
-      "likes": 239,
+      "views": 29706,
+      "likes": 334,
       "publishedAt": "2026-12-25",
       "publishedLabel": "25 dez 2026",
       "categories": [
@@ -53,8 +98,8 @@
       "thumb": "https://i.ytimg.com/vi/p6Rb0Xk8MTM/maxresdefault.jpg",
       "durationSec": 1919,
       "durationLabel": "31:59",
-      "views": 28156,
-      "likes": 666,
+      "views": 30509,
+      "likes": 745,
       "publishedAt": "2026-12-22",
       "publishedLabel": "22 dez 2026",
       "categories": [
@@ -107,8 +152,8 @@
       "thumb": "https://i.ytimg.com/vi/TGDTBWqkuEY/maxresdefault.jpg",
       "durationSec": 1280,
       "durationLabel": "21:20",
-      "views": 87263,
-      "likes": 1132,
+      "views": 89300,
+      "likes": 1168,
       "publishedAt": "2026-12-20",
       "publishedLabel": "20 dez 2026",
       "categories": [
@@ -153,8 +198,8 @@
       "thumb": "https://i.ytimg.com/vi/FpTOMK9magw/maxresdefault.jpg",
       "durationSec": 1030,
       "durationLabel": "17:10",
-      "views": 186876,
-      "likes": 1149,
+      "views": 203988,
+      "likes": 1231,
       "publishedAt": "2026-12-18",
       "publishedLabel": "18 dez 2026",
       "categories": [
@@ -195,8 +240,8 @@
       "thumb": "https://i.ytimg.com/vi/eLYd8GVdrxM/maxresdefault.jpg",
       "durationSec": 1342,
       "durationLabel": "22:22",
-      "views": 91020,
-      "likes": 1079,
+      "views": 92508,
+      "likes": 1090,
       "publishedAt": "2026-12-16",
       "publishedLabel": "16 dez 2026",
       "categories": [
@@ -241,8 +286,8 @@
       "thumb": "https://i.ytimg.com/vi/L55ze5aXM6w/maxresdefault.jpg",
       "durationSec": 1257,
       "durationLabel": "20:57",
-      "views": 140912,
-      "likes": 2061,
+      "views": 142649,
+      "likes": 2072,
       "publishedAt": "2026-12-14",
       "publishedLabel": "14 dez 2026",
       "categories": [
@@ -286,8 +331,8 @@
       "thumb": "https://i.ytimg.com/vi/3Pvc6N5FKaE/maxresdefault.jpg",
       "durationSec": 1143,
       "durationLabel": "19:03",
-      "views": 584924,
-      "likes": 6288,
+      "views": 595102,
+      "likes": 6358,
       "publishedAt": "2026-12-11",
       "publishedLabel": "11 dez 2026",
       "categories": [
@@ -340,8 +385,8 @@
       "thumb": "https://i.ytimg.com/vi/w87Un8Euhc8/maxresdefault.jpg",
       "durationSec": 1228,
       "durationLabel": "20:28",
-      "views": 25540,
-      "likes": 323,
+      "views": 25764,
+      "likes": 327,
       "publishedAt": "2026-12-10",
       "publishedLabel": "10 dez 2026",
       "categories": [
@@ -377,8 +422,8 @@
       "thumb": "https://i.ytimg.com/vi/3cjzsvdR_Ww/maxresdefault.jpg",
       "durationSec": 1379,
       "durationLabel": "22:59",
-      "views": 1209987,
-      "likes": 13605,
+      "views": 1219705,
+      "likes": 13688,
       "publishedAt": "2026-12-08",
       "publishedLabel": "08 dez 2026",
       "categories": [
@@ -423,8 +468,8 @@
       "thumb": "https://i.ytimg.com/vi/gOHk8sbBbHo/maxresdefault.jpg",
       "durationSec": 1203,
       "durationLabel": "20:03",
-      "views": 564036,
-      "likes": 6140,
+      "views": 567080,
+      "likes": 6163,
       "publishedAt": "2026-12-06",
       "publishedLabel": "06 dez 2026",
       "categories": [
@@ -472,8 +517,8 @@
       "thumb": "https://i.ytimg.com/vi/BpuV8g61oDU/maxresdefault.jpg",
       "durationSec": 887,
       "durationLabel": "14:47",
-      "views": 35054,
-      "likes": 426,
+      "views": 38336,
+      "likes": 437,
       "publishedAt": "2026-12-03",
       "publishedLabel": "03 dez 2026",
       "categories": [
@@ -521,8 +566,8 @@
       "thumb": "https://i.ytimg.com/vi/Vqm8HxYux4U/maxresdefault.jpg",
       "durationSec": 1139,
       "durationLabel": "18:59",
-      "views": 363291,
-      "likes": 3749,
+      "views": 364634,
+      "likes": 3761,
       "publishedAt": "2026-11-30",
       "publishedLabel": "30 nov 2026",
       "categories": [
@@ -567,8 +612,8 @@
       "thumb": "https://i.ytimg.com/vi/-g1QpMi6FRo/maxresdefault.jpg",
       "durationSec": 912,
       "durationLabel": "15:12",
-      "views": 532858,
-      "likes": 3258,
+      "views": 533157,
+      "likes": 3261,
       "publishedAt": "2026-11-28",
       "publishedLabel": "28 nov 2026",
       "categories": [
@@ -620,8 +665,8 @@
       "thumb": "https://i.ytimg.com/vi/X6WehCMmjXA/maxresdefault.jpg",
       "durationSec": 926,
       "durationLabel": "15:26",
-      "views": 500661,
-      "likes": 1943,
+      "views": 500882,
+      "likes": 1944,
       "publishedAt": "2026-11-26",
       "publishedLabel": "26 nov 2026",
       "categories": [
@@ -664,8 +709,8 @@
       "thumb": "https://i.ytimg.com/vi/YM7T-w04NTI/maxresdefault.jpg",
       "durationSec": 1052,
       "durationLabel": "17:32",
-      "views": 323425,
-      "likes": 3345,
+      "views": 323913,
+      "likes": 3349,
       "publishedAt": "2026-11-24",
       "publishedLabel": "24 nov 2026",
       "categories": [

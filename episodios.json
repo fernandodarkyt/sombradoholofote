@@ -1,11 +1,64 @@
 {
-  "updatedAt": "2026-12-29T04:32:44.286870+00:00",
+  "updatedAt": "2026-12-29T15:38:09.026921+00:00",
   "channel": {
     "id": "UCkfTNU7T5mUPF2XICoclcLw",
     "handle": "@SombradoHolofote",
-    "subscribersLabel": "11,40K"
+    "subscribersLabel": "11,60K"
   },
   "episodes": [
+    {
+      "id": "R6nF2gfZgj8",
+      "title": "Como Bozena e Copélia salvaram Toma Lá, Dá Cá",
+      "url": "https://www.youtube.com/watch?v=R6nF2gfZgj8",
+      "thumb": "https://i.ytimg.com/vi/R6nF2gfZgj8/maxresdefault.jpg",
+      "durationSec": 1294,
+      "durationLabel": "21:34",
+      "views": 5403,
+      "likes": 201,
+      "publishedAt": "2026-12-29",
+      "publishedLabel": "29 dez 2026",
+      "categories": [
+        "Globo",
+        "RedeTV! & Band",
+        "Humor & Bastidores",
+        "Guerras da TV"
+      ],
+      "synopsis": "Em setembro de 2007, poucas semanas após a estreia, uma nota nos bastidores da imprensa cravou o ultimato da Globo: se a audiência de Toma Lá, Dá Cá não reagisse, o seriado não viraria o ano no ar. Quem assistia à gritaria no 11º andar do condomínio Jambalaya Ocean Drive jurava que tudo era improviso, igual aos tempos de Sai de Baixo. Só...",
+      "chapters": [
+        {
+          "title": "O ultimato de 2007 e o mito do improviso",
+          "sec": 0
+        },
+        {
+          "title": "A sombra de Sai de Baixo e a ameaça de corte",
+          "sec": 71
+        },
+        {
+          "title": "O laboratório do Jambalaya: Bozena e a virada",
+          "sec": 385
+        },
+        {
+          "title": "Dona Álvara, Seu Ladir e o \"É mara!\"",
+          "sec": 570
+        },
+        {
+          "title": "Censura em Brasília, desgaste e dores nos bastidores",
+          "sec": 804
+        },
+        {
+          "title": "Norma Bengell, Miguel Magno e Ítalo Rossi fora do Projac",
+          "sec": 931
+        },
+        {
+          "title": "A nave espacial e a força nas reprises",
+          "sec": 1100
+        },
+        {
+          "title": "Por que a TV aberta nunca mais repetiu isso?",
+          "sec": 1223
+        }
+      ]
+    },
     {
       "id": "cZnuuisKUV4",
       "title": "Sai de Baixo: o caos que a Globo não controlava",
@@ -13,8 +66,8 @@
       "thumb": "https://i.ytimg.com/vi/cZnuuisKUV4/maxresdefault.jpg",
       "durationSec": 1054,
       "durationLabel": "17:34",
-      "views": 929547,
-      "likes": 8275,
+      "views": 1018100,
+      "likes": 9165,
       "publishedAt": "2026-12-27",
       "publishedLabel": "27 dez 2026",
       "categories": [
@@ -58,8 +111,8 @@
       "thumb": "https://i.ytimg.com/vi/VFhtIkQ0uOk/maxresdefault.jpg",
       "durationSec": 1383,
       "durationLabel": "23:03",
-      "views": 79322,
-      "likes": 754,
+      "views": 83392,
+      "likes": 786,
       "publishedAt": "2026-12-25",
       "publishedLabel": "25 dez 2026",
       "categories": [
@@ -98,8 +151,8 @@
       "thumb": "https://i.ytimg.com/vi/p6Rb0Xk8MTM/maxresdefault.jpg",
       "durationSec": 1919,
       "durationLabel": "31:59",
-      "views": 39682,
-      "likes": 994,
+      "views": 40522,
+      "likes": 1022,
       "publishedAt": "2026-12-22",
       "publishedLabel": "22 dez 2026",
       "categories": [
@@ -152,8 +205,8 @@
       "thumb": "https://i.ytimg.com/vi/TGDTBWqkuEY/maxresdefault.jpg",
       "durationSec": 1280,
       "durationLabel": "21:20",
-      "views": 105559,
-      "likes": 1366,
+      "views": 107024,
+      "likes": 1384,
       "publishedAt": "2026-12-20",
       "publishedLabel": "20 dez 2026",
       "categories": [
@@ -198,8 +251,8 @@
       "thumb": "https://i.ytimg.com/vi/FpTOMK9magw/maxresdefault.jpg",
       "durationSec": 1030,
       "durationLabel": "17:10",
-      "views": 314358,
-      "likes": 1857,
+      "views": 326175,
+      "likes": 1924,
       "publishedAt": "2026-12-18",
       "publishedLabel": "18 dez 2026",
       "categories": [
@@ -240,8 +293,8 @@
       "thumb": "https://i.ytimg.com/vi/eLYd8GVdrxM/maxresdefault.jpg",
       "durationSec": 1342,
       "durationLabel": "22:22",
-      "views": 99378,
-      "likes": 1161,
+      "views": 100183,
+      "likes": 1175,
       "publishedAt": "2026-12-16",
       "publishedLabel": "16 dez 2026",
       "categories": [
@@ -286,8 +339,8 @@
       "thumb": "https://i.ytimg.com/vi/L55ze5aXM6w/maxresdefault.jpg",
       "durationSec": 1257,
       "durationLabel": "20:57",
-      "views": 147750,
-      "likes": 2142,
+      "views": 148014,
+      "likes": 2146,
       "publishedAt": "2026-12-14",
       "publishedLabel": "14 dez 2026",
       "categories": [
@@ -331,8 +384,8 @@
       "thumb": "https://i.ytimg.com/vi/3Pvc6N5FKaE/maxresdefault.jpg",
       "durationSec": 1143,
       "durationLabel": "19:03",
-      "views": 629205,
-      "likes": 6751,
+      "views": 633309,
+      "likes": 6795,
       "publishedAt": "2026-12-11",
       "publishedLabel": "11 dez 2026",
       "categories": [
@@ -385,8 +438,8 @@
       "thumb": "https://i.ytimg.com/vi/w87Un8Euhc8/maxresdefault.jpg",
       "durationSec": 1228,
       "durationLabel": "20:28",
-      "views": 27247,
-      "likes": 347,
+      "views": 27446,
+      "likes": 351,
       "publishedAt": "2026-12-10",
       "publishedLabel": "10 dez 2026",
       "categories": [
@@ -422,8 +475,8 @@
       "thumb": "https://i.ytimg.com/vi/3cjzsvdR_Ww/maxresdefault.jpg",
       "durationSec": 1379,
       "durationLabel": "22:59",
-      "views": 1256545,
-      "likes": 14091,
+      "views": 1261513,
+      "likes": 14152,
       "publishedAt": "2026-12-08",
       "publishedLabel": "08 dez 2026",
       "categories": [
@@ -468,8 +521,8 @@
       "thumb": "https://i.ytimg.com/vi/gOHk8sbBbHo/maxresdefault.jpg",
       "durationSec": 1203,
       "durationLabel": "20:03",
-      "views": 586114,
-      "likes": 6400,
+      "views": 587820,
+      "likes": 6428,
       "publishedAt": "2026-12-06",
       "publishedLabel": "06 dez 2026",
       "categories": [
@@ -517,8 +570,8 @@
       "thumb": "https://i.ytimg.com/vi/BpuV8g61oDU/maxresdefault.jpg",
       "durationSec": 887,
       "durationLabel": "14:47",
-      "views": 48395,
-      "likes": 487,
+      "views": 49599,
+      "likes": 492,
       "publishedAt": "2026-12-03",
       "publishedLabel": "03 dez 2026",
       "categories": [
@@ -566,8 +619,8 @@
       "thumb": "https://i.ytimg.com/vi/Vqm8HxYux4U/maxresdefault.jpg",
       "durationSec": 1139,
       "durationLabel": "18:59",
-      "views": 368505,
-      "likes": 3788,
+      "views": 368939,
+      "likes": 3793,
       "publishedAt": "2026-11-30",
       "publishedLabel": "30 nov 2026",
       "categories": [
@@ -612,8 +665,8 @@
       "thumb": "https://i.ytimg.com/vi/-g1QpMi6FRo/maxresdefault.jpg",
       "durationSec": 912,
       "durationLabel": "15:12",
-      "views": 535087,
-      "likes": 3296,
+      "views": 535317,
+      "likes": 3300,
       "publishedAt": "2026-11-28",
       "publishedLabel": "28 nov 2026",
       "categories": [
@@ -665,8 +718,8 @@
       "thumb": "https://i.ytimg.com/vi/X6WehCMmjXA/maxresdefault.jpg",
       "durationSec": 926,
       "durationLabel": "15:26",
-      "views": 503093,
-      "likes": 1983,
+      "views": 503299,
+      "likes": 1986,
       "publishedAt": "2026-11-26",
       "publishedLabel": "26 nov 2026",
       "categories": [
@@ -709,8 +762,8 @@
       "thumb": "https://i.ytimg.com/vi/YM7T-w04NTI/maxresdefault.jpg",
       "durationSec": 1052,
       "durationLabel": "17:32",
-      "views": 327401,
-      "likes": 3384,
+      "views": 327771,
+      "likes": 3389,
       "publishedAt": "2026-11-24",
       "publishedLabel": "24 nov 2026",
       "categories": [

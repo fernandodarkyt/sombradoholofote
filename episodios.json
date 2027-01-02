@@ -1,11 +1,57 @@
 {
-  "updatedAt": "2027-01-01T15:39:16.348501+00:00",
+  "updatedAt": "2027-01-02T03:12:41.359995+00:00",
   "channel": {
     "id": "UCkfTNU7T5mUPF2XICoclcLw",
     "handle": "@SombradoHolofote",
-    "subscribersLabel": "13,10K"
+    "subscribersLabel": "13,40K"
   },
   "episodes": [
+    {
+      "id": "9Ilu5PQc5Ns",
+      "title": "The Noite: o desmanche da turma que veio da Band",
+      "url": "https://www.youtube.com/watch?v=9Ilu5PQc5Ns",
+      "thumb": "https://i.ytimg.com/vi/9Ilu5PQc5Ns/maxresdefault.jpg",
+      "durationSec": 941,
+      "durationLabel": "15:41",
+      "views": 10380,
+      "likes": 205,
+      "publishedAt": "2027-01-01",
+      "publishedLabel": "01 jan 2027",
+      "categories": [
+        "SBT",
+        "Globo",
+        "RedeTV! & Band",
+        "Humor & Bastidores",
+        "Guerras da TV"
+      ],
+      "synopsis": "No fim de 2013, Danilo Gentili deixou a Band e levou quase todo o elenco e a equipe do Agora é Tarde para o SBT, dando origem ao The Noite. A mudança custou caro: processos milionários que chegaram ao STJ, um único colega que decidiu ficar na Band e, nos 12 anos seguintes, uma sequência de baixas que transformou por completo o sofá...",
+      "chapters": [
+        {
+          "title": "A saída da Band e o sofá que se desmontou",
+          "sec": 0
+        },
+        {
+          "title": "Do piloto na gaveta ao especial de Natal na Band",
+          "sec": 60
+        },
+        {
+          "title": "O SMS de Marcelo Mansfield e a disputa com Rafinha Bastos",
+          "sec": 297
+        },
+        {
+          "title": "O desmanche no sofá do The Noite",
+          "sec": 509
+        },
+        {
+          "title": "A crise de 2025, o reencontro e a renovação até 2028",
+          "sec": 703
+        },
+        {
+          "title": "Encerramento",
+          "sec": 933
+        }
+      ]
+    },
     {
       "id": "R6nF2gfZgj8",
       "title": "Como Bozena e Copélia salvaram Toma Lá, Dá Cá",
@@ -13,8 +59,8 @@
       "thumb": "https://i.ytimg.com/vi/R6nF2gfZgj8/maxresdefault.jpg",
       "durationSec": 1294,
       "durationLabel": "21:34",
-      "views": 288013,
-      "likes": 3851,
+      "views": 314119,
+      "likes": 4215,
       "publishedAt": "2026-12-29",
       "publishedLabel": "29 dez 2026",
       "categories": [
@@ -66,8 +112,8 @@
       "thumb": "https://i.ytimg.com/vi/cZnuuisKUV4/maxresdefault.jpg",
       "durationSec": 1054,
       "durationLabel": "17:34",
-      "views": 1518877,
-      "likes": 13948,
+      "views": 1620197,
+      "likes": 14852,
       "publishedAt": "2026-12-27",
       "publishedLabel": "27 dez 2026",
       "categories": [
@@ -111,8 +157,8 @@
       "thumb": "https://i.ytimg.com/vi/VFhtIkQ0uOk/maxresdefault.jpg",
       "durationSec": 1383,
       "durationLabel": "23:03",
-      "views": 99463,
-      "likes": 908,
+      "views": 101163,
+      "likes": 931,
       "publishedAt": "2026-12-25",
       "publishedLabel": "25 dez 2026",
       "categories": [
@@ -151,8 +197,8 @@
       "thumb": "https://i.ytimg.com/vi/p6Rb0Xk8MTM/maxresdefault.jpg",
       "durationSec": 1919,
       "durationLabel": "31:59",
-      "views": 44685,
-      "likes": 1111,
+      "views": 45384,
+      "likes": 1127,
       "publishedAt": "2026-12-22",
       "publishedLabel": "22 dez 2026",
       "categories": [
@@ -205,8 +251,8 @@
       "thumb": "https://i.ytimg.com/vi/TGDTBWqkuEY/maxresdefault.jpg",
       "durationSec": 1280,
       "durationLabel": "21:20",
-      "views": 119875,
-      "likes": 1576,
+      "views": 122547,
+      "likes": 1634,
       "publishedAt": "2026-12-20",
       "publishedLabel": "20 dez 2026",
       "categories": [
@@ -251,8 +297,8 @@
       "thumb": "https://i.ytimg.com/vi/FpTOMK9magw/maxresdefault.jpg",
       "durationSec": 1030,
       "durationLabel": "17:10",
-      "views": 406312,
-      "likes": 2412,
+      "views": 419948,
+      "likes": 2513,
       "publishedAt": "2026-12-18",
       "publishedLabel": "18 dez 2026",
       "categories": [
@@ -293,8 +339,8 @@
       "thumb": "https://i.ytimg.com/vi/eLYd8GVdrxM/maxresdefault.jpg",
       "durationSec": 1342,
       "durationLabel": "22:22",
-      "views": 107545,
-      "likes": 1263,
+      "views": 109610,
+      "likes": 1291,
       "publishedAt": "2026-12-16",
       "publishedLabel": "16 dez 2026",
       "categories": [
@@ -339,8 +385,8 @@
       "thumb": "https://i.ytimg.com/vi/L55ze5aXM6w/maxresdefault.jpg",
       "durationSec": 1257,
       "durationLabel": "20:57",
-      "views": 151358,
-      "likes": 2192,
+      "views": 152429,
+      "likes": 2212,
       "publishedAt": "2026-12-14",
       "publishedLabel": "14 dez 2026",
       "categories": [
@@ -384,8 +430,8 @@
       "thumb": "https://i.ytimg.com/vi/3Pvc6N5FKaE/maxresdefault.jpg",
       "durationSec": 1143,
       "durationLabel": "19:03",
-      "views": 668232,
-      "likes": 7289,
+      "views": 677562,
+      "likes": 7428,
       "publishedAt": "2026-12-11",
       "publishedLabel": "11 dez 2026",
       "categories": [
@@ -438,8 +484,8 @@
       "thumb": "https://i.ytimg.com/vi/w87Un8Euhc8/maxresdefault.jpg",
       "durationSec": 1228,
       "durationLabel": "20:28",
-      "views": 28617,
-      "likes": 371,
+      "views": 28920,
+      "likes": 380,
       "publishedAt": "2026-12-10",
       "publishedLabel": "10 dez 2026",
       "categories": [
@@ -475,8 +521,8 @@
       "thumb": "https://i.ytimg.com/vi/3cjzsvdR_Ww/maxresdefault.jpg",
       "durationSec": 1379,
       "durationLabel": "22:59",
-      "views": 1299721,
-      "likes": 14525,
+      "views": 1308816,
+      "likes": 14623,
       "publishedAt": "2026-12-08",
       "publishedLabel": "08 dez 2026",
       "categories": [
@@ -521,8 +567,8 @@
       "thumb": "https://i.ytimg.com/vi/gOHk8sbBbHo/maxresdefault.jpg",
       "durationSec": 1203,
       "durationLabel": "20:03",
-      "views": 603384,
-      "likes": 6669,
+      "views": 606817,
+      "likes": 6731,
       "publishedAt": "2026-12-06",
       "publishedLabel": "06 dez 2026",
       "categories": [
@@ -570,8 +616,8 @@
       "thumb": "https://i.ytimg.com/vi/BpuV8g61oDU/maxresdefault.jpg",
       "durationSec": 887,
       "durationLabel": "14:47",
-      "views": 64415,
-      "likes": 577,
+      "views": 70077,
+      "likes": 610,
       "publishedAt": "2026-12-03",
       "publishedLabel": "03 dez 2026",
       "categories": [
@@ -619,8 +665,8 @@
       "thumb": "https://i.ytimg.com/vi/Vqm8HxYux4U/maxresdefault.jpg",
       "durationSec": 1139,
       "durationLabel": "18:59",
-      "views": 375988,
-      "likes": 3832,
+      "views": 377387,
+      "likes": 3837,
       "publishedAt": "2026-11-30",
       "publishedLabel": "30 nov 2026",
       "categories": [
@@ -665,8 +711,8 @@
       "thumb": "https://i.ytimg.com/vi/-g1QpMi6FRo/maxresdefault.jpg",
       "durationSec": 912,
       "durationLabel": "15:12",
-      "views": 537793,
-      "likes": 3338,
+      "views": 538174,
+      "likes": 3344,
       "publishedAt": "2026-11-28",
       "publishedLabel": "28 nov 2026",
       "categories": [
@@ -718,8 +764,8 @@
       "thumb": "https://i.ytimg.com/vi/X6WehCMmjXA/maxresdefault.jpg",
       "durationSec": 926,
       "durationLabel": "15:26",
-      "views": 505824,
-      "likes": 2027,
+      "views": 506147,
+      "likes": 2032,
       "publishedAt": "2026-11-26",
       "publishedLabel": "26 nov 2026",
       "categories": [
@@ -762,8 +808,8 @@
       "thumb": "https://i.ytimg.com/vi/YM7T-w04NTI/maxresdefault.jpg",
       "durationSec": 1052,
       "durationLabel": "17:32",
-      "views": 330305,
-      "likes": 3413,
+      "views": 330636,
+      "likes": 3420,
       "publishedAt": "2026-11-24",
       "publishedLabel": "24 nov 2026",
       "categories": [
